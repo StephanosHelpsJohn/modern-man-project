@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Your Future Project | Strategic Mentorship for Men</title>
+    <meta name="description" content="Strategic mentorship for education, career growth, and social excellence.">
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,300;0,400;0,700;1,700;1,900&display=swap" rel="stylesheet">
+    <!-- Animate on Scroll -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body class="bg-white text-slate-900 antialiased">
+
+    <!-- Navigation -->
+    <nav class="fixed w-full z-50 bg-white/95 backdrop-blur-md border-b border-slate-100">
+        <div class="max-w-7xl mx-auto px-6 md:px-12 py-5 flex justify-between items-center">
+            <a href="#" class="text-2xl font-black tracking-tighter italic leading-none">
+                YOUR FUTURE<br><span class="text-blue-600">PROJECT</span>
+            </a>
+            <div class="hidden lg:flex items-center space-x-12 text-[10px] font-bold uppercase tracking-[0.3em]">
+                <a href="#pillars" class="nav-link">The Pillars</a>
+                <a href="#approach" class="nav-link">The Method</a>
+                <a href="#about" class="nav-link">The Mentor</a>
+                <a href="#contact" class="bg-slate-900 text-white px-8 py-4 hover:bg-blue-600 transition duration-300">Start Project</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="relative min-h-screen flex flex-col justify-center px-6 md:px-12 max-w-7xl mx-auto border-x border-slate-100">
+        <div class="blueprint-grid absolute inset-0 opacity-30 -z-10"></div>
+        
+        <div class="pt-20" data-aos="fade-up">
+            <p class="text-blue-600 font-bold uppercase tracking-[0.5em] text-[10px] mb-6">Strategic Life Architecture</p>
+            <h1 class="text-[clamp(3rem,10vw,7.5rem)] font-black italic uppercase leading-[0.85] tracking-tighter mb-12">
+                BUILDING <br>
+                <span class="text-slate-300 not-italic font-light">THE</span> <br>
+                MODERN MAN.
+            </h1>
+        </div>
+
+        <div class="grid lg:grid-cols-2 gap-16 items-end" data-aos="fade-up" data-aos-delay="200">
+            <div class="max-w-lg">
+                <p class="text-xl text-slate-500 font-light leading-relaxed mb-10 border-l-4 border-blue-600 pl-6">
+                    Success is not an accident; it is an engineered outcome. We provide young men with the tactical blueprint to dominate their education, accelerate their careers, and become magnetic in their social lives.
+                </p>
+                <div class="flex flex-wrap gap-6">
+                    <a href="#contact" class="bg-slate-900 text-white px-10 py-5 text-xs font-bold uppercase tracking-widest hover:bg-blue-600 transition shadow-xl">Apply for Mentorship</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- The Problem Section -->
+    <section class="py-32 px-6 md:px-12 bg-slate-50 border-y border-slate-200">
+        <div class="max-w-4xl mx-auto text-center" data-aos="fade-up">
+            <h2 class="text-4xl md:text-5xl font-black italic uppercase mb-10 leading-tight">
+                "Just figure it out" <br><span class="text-slate-400">is not a strategy.</span>
+            </h2>
+            <div class="text-lg text-slate-600 font-light leading-relaxed space-y-6">
+                <p>Most men drift through their twenties, guessing which degree to take, which job to accept, and how to present themselves to the world. This trial and error costs you your most valuable asset: <strong>Time.</strong></p>
+                <p>I work with men who are ready to stop guessing and start building. Through high-level strategic planning, we align your academic choices and career growth with a social presence that commands respect and attraction.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- The Three Pillars -->
+    <section id="pillars" class="py-32 px-6 md:px-12 max-w-7xl mx-auto border-x border-slate-100">
+        <div class="mb-20" data-aos="fade-right">
+            <h2 class="text-xs font-bold text-blue-600 uppercase tracking-[0.5em] mb-4">Focus Areas</h2>
+            <h3 class="text-5xl font-black italic uppercase">The Three Pillars.</h3>
+        </div>
+
+        <div class="grid md:grid-cols-3 gap-1px bg-slate-200 border border-slate-200">
+            <!-- Pillar 1 -->
+            <div class="bg-white p-12 hover:bg-slate-50 transition duration-500" data-aos="fade-up">
+                <span class="text-slate-200 font-black text-6xl italic block mb-6">01</span>
+                <h4 class="text-2xl font-black italic uppercase mb-6 leading-none">Academic <br>Strategy</h4>
+                <p class="text-slate-500 text-sm leading-relaxed mb-8">Engineering your education. We select institutions and programs that maximize your ROI and professional network.</p>
+                <ul class="space-y-3 text-[10px] font-bold uppercase tracking-widest text-blue-600">
+                    <li>→ Institution Selection</li>
+                    <li>→ Application Architecture</li>
+                </ul>
+            </div>
+            <!-- Pillar 2 -->
+            <div class="bg-white p-12 hover:bg-slate-50 transition duration-500" data-aos="fade-up" data-aos-delay="100">
+                <span class="text-slate-200 font-black text-6xl italic block mb-6">02</span>
+                <h4 class="text-2xl font-black italic uppercase mb-6 leading-none">Career <br>Growth</h4>
+                <p class="text-slate-500 text-sm leading-relaxed mb-8">Building corporate authority. Tactical guidance on high-income skill acquisition and executive presence.</p>
+                <ul class="space-y-3 text-[10px] font-bold uppercase tracking-widest text-blue-600">
+                    <li>→ Professional Branding</li>
+                    <li>→ Negotiation Strategy</li>
+                </ul>
+            </div>
+            <!-- Pillar 3 -->
+            <div class="bg-white p-12 hover:bg-slate-50 transition duration-500" data-aos="fade-up" data-aos-delay="200">
+                <span class="text-slate-200 font-black text-6xl italic block mb-6">03</span>
+                <h4 class="text-2xl font-black italic uppercase mb-6 leading-none">Social <br>Calibration</h4>
+                <p class="text-slate-500 text-sm leading-relaxed mb-8">Excellence is attractive. We refine your communication and presentation to naturally appeal to high-quality partners.</p>
+                <ul class="space-y-3 text-[10px] font-bold uppercase tracking-widest text-blue-600">
+                    <li>→ Visual Identity</li>
+                    <li>→ Social Intelligence</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- The Guidance Approach -->
+    <section id="approach" class="bg-slate-900 text-white py-32 px-6 md:px-12 overflow-hidden">
+        <div class="max-w-7xl mx-auto">
+            <div class="flex flex-col lg:flex-row justify-between items-end mb-24 gap-12">
+                <div data-aos="fade-right">
+                    <h2 class="text-xs font-bold text-blue-400 uppercase tracking-[0.5em] mb-6">The Method</h2>
+                    <h3 class="text-6xl font-black italic uppercase leading-none">Guidance <br>Approach.</h3>
+                </div>
+                <p class="max-w-md text-slate-400 font-light text-lg" data-aos="fade-left">
+                    Direct mentorship using CEO-level strategic rigor. We don't deal in feelings; we deal in targets and results.
+                </p>
+            </div>
+
+            <div class="grid md:grid-cols-4 gap-12">
+                <div class="group" data-aos="fade-up">
+                    <div class="text-4xl font-black italic mb-4 text-slate-700 group-hover:text-blue-500 transition uppercase">Assess</div>
+                    <p class="text-slate-400 text-sm leading-relaxed">A 360-degree audit of your current standing, identifying social and professional bottlenecks.</p>
+                </div>
+                <div class="group" data-aos="fade-up" data-aos-delay="100">
+                    <div class="text-4xl font-black italic mb-4 text-slate-700 group-hover:text-blue-500 transition uppercase">Plan</div>
+                    <p class="text-slate-400 text-sm leading-relaxed">Development of a custom 12-month blueprint for career, academic, and social evolution.</p>
+                </div>
+                <div class="group" data-aos="fade-up" data-aos-delay="200">
+                    <div class="text-4xl font-black italic mb-4 text-slate-700 group-hover:text-blue-500 transition uppercase">Act</div>
+                    <p class="text-slate-400 text-sm leading-relaxed">Execution phase. Real-world application of strategies with constant accountability.</p>
+                </div>
+                <div class="group" data-aos="fade-up" data-aos-delay="300">
+                    <div class="text-4xl font-black italic mb-4 text-slate-700 group-hover:text-blue-500 transition uppercase">Refine</div>
+                    <p class="text-slate-400 text-sm leading-relaxed">Measuring the world's response. Adjusting the strategy to ensure maximum attraction and respect.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-32 px-6 md:px-12 max-w-7xl mx-auto border-x border-slate-100">
+        <div class="grid lg:grid-cols-2 gap-24">
+            <div data-aos="fade-right">
+                <h3 class="text-4xl font-black italic uppercase mb-8 leading-tight">Secure Your <br>Blueprint.</h3>
+                <p class="text-slate-600 text-lg font-light mb-12 leading-relaxed">
+                    I only accept 10 new clients per quarter. This is to ensure every "Future Project" receives the strategic intensity it requires.
+                </p>
+                <div class="space-y-6">
+                    <div class="flex items-center space-x-4">
+                        <span class="w-2 h-2 bg-blue-600 rounded-full"></span>
+                        <span class="text-[10px] font-bold uppercase tracking-widest">3 Continents of experience</span>
+                    </div>
+                    <div class="flex items-center space-x-4">
+                        <span class="w-2 h-2 bg-blue-600 rounded-full"></span>
+                        <span class="text-[10px] font-bold uppercase tracking-widest">CEO Mentorship Level</span>
+                    </div>
+                </div>
+            </div>
+            <div class="bg-slate-50 p-12 border border-slate-200 blueprint-grid relative" data-aos="fade-left">
+                <form id="contact-form" class="space-y-10">
+                    <input type="text" placeholder="NAME" class="w-full bg-transparent border-b-2 border-slate-200 py-4 text-xs font-bold tracking-[0.3em] focus:outline-none focus:border-blue-600 uppercase transition">
+                    <input type="email" placeholder="EMAIL" class="w-full bg-transparent border-b-2 border-slate-200 py-4 text-xs font-bold tracking-[0.3em] focus:outline-none focus:border-blue-600 uppercase transition">
+                    <select class="w-full bg-transparent border-b-2 border-slate-200 py-4 text-xs font-bold tracking-[0.3em] focus:outline-none focus:border-blue-600 uppercase transition">
+                        <option>Academic strategy</option>
+                        <option>Career Growth</option>
+                        <option>Social Calibration</option>
+                        <option>Full Architecture</option>
+                    </select>
+                    <button type="submit" class="w-full bg-slate-900 text-white font-black py-6 uppercase tracking-[0.5em] text-[10px] hover:bg-blue-600 transition duration-500 shadow-2xl">
+                        Submit Brief —>
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="py-20 px-6 border-t border-slate-100 max-w-7xl mx-auto flex flex-col md:flex-row justify-between items-center gap-10">
+        <div class="text-2xl font-black tracking-tighter italic leading-none">
+            YOUR FUTURE<br><span class="text-blue-600">PROJECT</span>
+        </div>
+        <p class="text-[10px] font-bold text-slate-400 tracking-[0.3em] uppercase">© 2026 Your Future Project. All Rights Reserved.</p>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+        AOS.init({ duration: 1000, once: true });
+    </script>
+</body>
+</html>
